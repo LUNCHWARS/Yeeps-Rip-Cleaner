@@ -1,0 +1,56 @@
+{
+   "data": {
+      "copy_location": "D:/Yeep Rips/!Prepared Rips",
+      "delete_lods?": true
+   },
+
+   "folders_to_keep": ["Mesh"],
+   
+   "phrases_to_delete": ["LOD"],
+
+   "sorting": {
+      "Mesh": {
+         "Cosmetics" : {
+            "key_words": ["cosmetic","cosmetc"],
+            "ignore_words": ["store", "shop", "block", "display"],
+            "sub_folders": {
+               "Favorites": {
+                  "key_words" : ["alpha"]
+               },
+               "Pets": {
+                  "key_words": ["pet"]
+               },
+               "CC": {
+                  "key_words": ["creator"]
+               },
+               "Watches": {
+                  "key_words": ["watch", "wrist"]
+               },
+               "Face": {
+                  "key_words": ["face", "facial", "glasses", "eye", "nose", "beard", "mouth", "whistle", "lip", "teeth", "chop",
+                  "mask", "chin", "ear", "stache"]
+               },
+               "Hats": {
+                  "key_words": ["hat", "head", "hair", "neck", "bolt", "horn", "turkey", "helmet", "hood", "defense","yat"],
+                  "ignore_words": ["body", "arms", "torso", "hoodie"]
+               },
+               "Body": {
+                  "key_words": ["body", "shirt", "torso", "pant", "bottom", "bunny", "leg", "feet", "chest", "jacket", "coat",
+                  "dress", "mittens", "shoe", "skirt","hoodie"]
+               },
+               "Sleeves": {
+                  "key_words": ["arm","sleeve"]
+               },
+               "Zippers": {
+                  "key_words": ["zipper","bowtie"]
+               },
+               "Back": {
+                  "key_words": ["back", "tail", "wing", "tank", "number", "staff", "wand", "pot", "cape"]
+               }
+            }
+         },
+         "Other": {
+         }
+      }
+   }
+}
