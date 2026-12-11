@@ -1,10 +1,15 @@
 {
+   "preset_author": "LUNCHWARS",
+
    "data": {
-      "copy_location": "D:/Yeep Rips/!Prepared Rips",
-      "delete_lods?": true
+      "copy_location": "C:/Yeeps Rips/!Prepared Rips",
+      "delete_lods?": true,
+      "extract_resources?": true,
+      "delete_copied_folders?": true,
+      "i_understand": true
    },
 
-   "folders_to_keep": ["Mesh"],
+   "folders_to_keep": ["AudioClip"],
    
    "phrases_to_delete": ["LOD"],
 
@@ -31,7 +36,7 @@
                   "mask", "chin", "ear", "stache"]
                },
                "Hats": {
-                  "key_words": ["hat", "head", "hair", "neck", "bolt", "horn", "turkey", "helmet", "hood", "defense","yat"],
+                  "key_words": ["hat", "head", "hair", "neck", "bolt", "cooked", "horn", "helmet", "hood", "defense","yat"],
                   "ignore_words": ["body", "arms", "torso", "hoodie"]
                },
                "Body": {
@@ -49,8 +54,52 @@
                }
             }
          },
-         "Other": {
-         }
+         "Other Models": {}
+      },
+
+      "Texture2D": {
+         "Important Textures": {
+            "key_words": ["global","plush","power","merch"],
+            "ignore_words": ["web"]
+         },
+         "Key Art": {
+            "key_words": ["key"]
+         },
+         "Record Art": {
+            "key_words": ["record"]
+         },
+         "Tech Webs":{
+            "key_words": ["web"]
+         },
+         "Other Textures": {}
+      },
+      "Resources": {
+         "Important Textures": {
+            "key_words": ["bomb"]
+         },
+         "Key Art": {
+            "key_words": ["key"]
+         },
+         "Other Models": {
+            "key_words": [".glb"]
+         },
+         "Other Textures": {}
+      },
+      "AudioClip": {
+         "Records": {
+            "key_words": ["8bitsofboogie","afterglow","anotherworld","aquaparadise","arithmomania","balala","barnacleboogie","basementradio","beachtheme","bittersweettimes","blackbileblues","boogiedown","boombug","breadbeats","brightnight","buffering","butterfly","charmingspace","cherryblast","clumsytunez","conversation","cosmoticenergy","cyberconquest","deserttheme","drumminginthecity","elevator","fantasytheme","featherlight","felineshoppy","fleshmanor","float.ogg","floralfactory","fluffypillow","forgottenmemory","freshphilosophy","friendly","galacticlounge","guh","halloweentheme","hardwired","holidaytheme","homeland","hyperspacecruise","jamnjig","jerseyjazz","jeweljam","lemonswing","lightsout","lofichill","longdays","lushcircuit","midnightrush","mischievousmittens","morningroutine","no.ogg","overlookedmenu","pink.ogg","pixelpath","rhodesimprov","ribbit","rocketride","rosemarylullaby","run.ogg","saturdaymorning","saturn","seconddoesntcut","seekersovertime","seeksoughtfound","skybasers","snowangels","snowtheme","spacetheme","spike.ogg","spiralingchills","suburbtheme","summernights","sunnyyeeps","sweatingamile","tag.ogg","thefinalhider","theflyingyeep","themotherboard","theyeepsteriouswaltz","throughthenebula","timesrunninglow","tomb.ogg","traversingbiomes","twentyfourseven","velvetwalk","voidstorm","warmfieldquest","wildsstyle","yeepsbreakcore","youwillglow"],
+            "ignore_words": ["mono","nametag","dino","die"]
+         },
+         "Audio-Amb": {
+            "key_words": ["amb"]
+         },
+         "Audio-Int": {
+            "key_words": ["int"]
+         },
+         "Audio-Emi": {
+            "key_words": ["emi"]
+         },
+         "Other Audio" : {}
       }
    }
 }
