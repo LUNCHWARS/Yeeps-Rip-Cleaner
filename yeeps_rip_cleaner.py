@@ -37,8 +37,6 @@ def copy_folders():
 
     if "copy_location" not in settings["data"]:
         copy_location = filedialog.askdirectory(title="Please select where you want the cleaned folder")
-    # elif settings["copy_location"] == None:
-    #     copy_location = filedialog.askdirectory(title="Please select where you want the cleaned folder")
     else:
         copy_location = settings["data"]["copy_location"]
     if not copy_location:
@@ -46,6 +44,7 @@ def copy_folders():
 
     for folder in settings["folders_to_keep"]:
         shutil.copytree(f"{folder_path}/Assets/{folder}", f"{copy_location}/{copy_name}/{folder}", dirs_exist_ok=True)
+        print(f"copied {folder}")
 
     new_path = f"{copy_location}/{copy_name}"
 
@@ -212,9 +211,9 @@ def sort_folders():
                 level_counts[level] += 1
             if settings["data"]["delete_copied_folders?"]:
                 shutil.rmtree(f"{new_path}/{folder}")
-    with open(f"{new_path}/Credits.txt", "w", encoding="utf-8") as file:
+    with open(f"{new_path}/PlsReadMe.txt", "w", encoding="utf-8") as file:
         file.write("These files were sorted with Yeeps Rip Cleaner by LUNCHWARS\nYou can find it here: https://github.com/LUNCHWARS/Yeeps-Rip-Cleaner\n\n")
-        file.write("Please include this with the files if you intend on sending them to someone ::)\n\n")
+        file.write("Please include this with your ripped files if you intend on sending them to someone ::)\n\n")
         file.write(f"The author of this sorting preset is {settings["preset_author"]}")
 
 def create_loading_window():
@@ -255,13 +254,34 @@ def main():
 
 def do_all_stuff():
     update_loading_text("Copying folders")
-    copy_folders()
+    try:
+        copy_folders()
+    except Exception as error:
+        loading_text.set("Couldn't copy files.\nPlease make sure you select the right folder.\nCheck the terminal for more info\n\nYou can close this window")
+        print(error)
+        while True:
+            loading_window.update_idletasks()
+            loading_window.mainloop()
 
-    update_loading_text("Deleting files")
-    delete_files()
+    try:
+        update_loading_text("Deleting files")
+        delete_files()
+    except Exception as error:
+        loading_text.set("Couldn't delete files.\nCheck the terminal for more info\n\nYou can close this window")
+        print(error)
+        while True:
+            loading_window.update_idletasks()
+            loading_window.mainloop()
 
-    update_loading_text("Sorting folders")
-    sort_folders()
+    try:
+        update_loading_text("Sorting folders")
+        sort_folders()
+    except Exception as error:
+        loading_text.set("Couldn't sort files.\nCheck the terminal for more info\n\nYou can close this window")
+        print(error)
+        while True:
+            loading_window.update_idletasks()
+            loading_window.mainloop()
 
     loading_window.destroy()
 
