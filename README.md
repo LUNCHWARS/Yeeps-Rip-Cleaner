@@ -40,7 +40,9 @@ I'm gonna go over all the settings from top to bottom:
 
 "phrases_to_delete": These are the words that the script looks for when deleting LODS. You can add any other words if you want to.
 
-"sorting": This is the most important section. This is where you create the file structure for your sorted folders. I am going to split this up into multiple sections. If at any point you are confused, I would recommend looking at the default settings.json sorting pattern as it's a great example of what you can do
+"sorting": This is the most important section. This is where you create the file structure for your sorted folders. There is a section below explaining how to set this up. If at any point you are confused, I would recommend looking at the default settings.json sorting pattern as it's a great example of what you can do
+
+# Sorting
 
 First, you make a key with the name of the copied folder that you want to sort (e.g. "Mesh"). You can have as many of these as you want, but they won't do anything unless you are actually copying in a folder with this name.
 
