@@ -24,16 +24,17 @@ I'm gonna go over all the settings from top to bottom:
 
 "preset_author": This is where you put your name so other people can see who made the incredibley cool and complex sorting preset you made. This is the name that gets put in the credits file.
 
-data: this is a section that just hold some really specific settings.
-    "copy_location": This will not be in the preset by default. If you add it, and then give it a path, then it will skip the popup asking you for a copy location.
-    
-    "delete_lods?": This determines whether or not the script will delete all the files that contain words from "phrases_to_delete". See below for that. The only reason you would really turn this off would be if you want the lods for some reason.
+"data": this is a section that just holds some really specific settings.
 
-    "extract_resources": Because of how strange the resources folder is laid out, I made a custom function to extract all the useful stuff from it. However, it might delete some of the stuff that you want to look at, so you can disable it if you want. 
+"copy_location": This will not be in the preset by default. If you add it to the data section, and then give it a path, then it will skip the popup asking you for a copy location.
 
-    "delete_copied_folders": This setting will make it so that once once a copied folder (e.g. "Mesh" or "Texture2D") is done having it's files sorted, it will delete it. if you turn this on, and you don't want a bunch of files to be delete, make sure that you have a catch all subfolder for the copied folder.
+"delete_lods?": This determines whether or not the script will delete all the files that contain words from "phrases_to_delete". See below for that. The only reason you would really turn this off would be if you want the lods for some reason.
 
-    "i_understand": This is to make sure that people don't screw up their files and stuff. I also had it there just to make sure people knew how to change settings.
+"extract_resources": Because of how strange the resources folder is laid out, I made a custom function to extract all the useful stuff from it. However, it might delete some of the stuff that you want to look at, so you can disable it if you want. 
+
+"delete_copied_folders": This setting will make it so that once once a copied folder (e.g. "Mesh" or "Texture2D") is done having it's files sorted, it will delete it. if you turn this on, and you don't want a bunch of files to be delete, make sure that you have a catch all subfolder for the copied folder.
+
+"i_understand": This is to make sure that people don't screw up their files and stuff. I also had it there just to make sure people knew how to change settings.
 
 "folders_to_keep": This determines what folder you want to keep from your ripped files. The main four that you will most likely be using are "Mesh", "Resources", "Texture2D", and "AudioClip". 
 
