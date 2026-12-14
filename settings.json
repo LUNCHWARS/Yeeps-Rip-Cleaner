@@ -6,7 +6,7 @@
       "delete_lods?": true,
       "extract_resources?": true,
       "delete_copied_folders?": true,
-      "i_understand": true
+      "i_understand": false
    },
 
    "folders_to_keep": ["AudioClip","Resources","Texture2D","Mesh"],
