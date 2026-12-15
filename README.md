@@ -1,5 +1,7 @@
 # Yeeps-Rip-Cleaner
 
+if you want to watch a video instead of reading, then go here: https://www.youtube.com/watch?v=7CtfuB-Thkc
+
 I created the original version of this because I really didn't like looking through all of the LODs in the Yeeps game files, and then got carried away making it so that it would sort it. However, when I made that version I wasn't really that great at coding, so some of it was made with AI, and it hardly worked. 
 
 Now that I've taken a python class, I decided to come back to it and recreate it from scratch, this time with no AI.(I think anyone with some proper coding experience will be able to tell that this isn't AI just by how bad it's laid out lol)
